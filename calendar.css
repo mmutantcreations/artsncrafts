@@ -1,0 +1,87 @@
+@media (max-width:575px) {
+    .display-4 {
+        font-size: 1.5rem;
+    }
+    .day h5 {
+        background-color: #ff9fd7;
+        padding: 3px 5px 5px;
+        margin: -8px -8px 8px -8px;
+    }
+    .date {
+        padding-left: 4px;
+    }
+}
+
+@media (min-width: 400px) {
+    .day {
+        height: 14.2857vw;
+    }
+}
+.sidepanel  {
+  font-family: 'Ink free', sans-serif;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  height: 250px;
+  top: 0;
+  left: 0;
+  background-color: #000000;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 40px;
+}
+
+.sidepanel a {
+  text-decoration: none;
+  padding: 6px 6px 6px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color:#f50b0b;
+  display: flex;
+  transition: 0.3s;
+}
+
+.sidepanel a:hover {
+  text-decoration: none;  
+  color: #ffffff;
+  justify-content: center;
+  transition: .05s;
+}
+
+.sidepanel .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+}
+
+.openbtn {
+  font-size: 20px;
+  cursor: pointer;
+  background-color: #0e0d0d;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+}
+
+.openbtn:hover {
+  background-color:#fa0404;
+}
+.sidepanel-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.menu-container .menu-text {
+  display: block; /* Hide text by default */
+}
+
+.menu-container:hover .menu-text {
+  display: block; /* Show on hover */
+  
+}
+
+/* Optional: Shift icon left when text appears */
+.menu-container:hover .hamburger-icon {
+  margin-right: 5px;
+}
